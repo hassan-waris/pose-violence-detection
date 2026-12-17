@@ -1,0 +1,19 @@
+# Data and model files stay out of git (download or regenerate them)
+data/
+outputs/
+*.npy
+*.mp4
+*.avi
+*.mov
+*.pt
+*.keras
+*.h5
+
+# Python / editors / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+.DS_Store
