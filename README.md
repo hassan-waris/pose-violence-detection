@@ -18,16 +18,9 @@ video ──► YOLO11 pose (17 keypoints per frame) ──► keypoint sequence
 
 Actions (fighting, robbery, falls…) are grouped into four behaviour classes in `configs/action_to_behaviour.json`: `aggressive`, `suspicious`, `unusual` and `normal`.
 
-## Results
+## Status
 
-> Re-training with separate validation and test sets is in progress. Test-set results (per-class precision/recall and the confusion matrix) will be added here.
-
-| Class | Precision | Recall | F1 |
-|---|---|---|---|
-| aggressive | – | – | – |
-| suspicious | – | – | – |
-| unusual | – | – | – |
-| normal | – | – | – |
+**Work in progress.** The pipeline is built: keypoint extraction, training, and evaluation on a held-out test set. Test-set results will be published once the `normal` class has data and the model has been retrained. See the roadmap below for what's next.
 
 ## Quick start
 
